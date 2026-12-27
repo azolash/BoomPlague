@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# app data — don't commit
+browser_profile/
+chrome-profile/
+songs/
+artists/
+*.m4a
+*.mp3
+*.flac
+har.har
+cookies.json
